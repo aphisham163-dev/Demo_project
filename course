@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+    <style>
+
+        .form-container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #198754;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            font-weight: 500;
+            color: #333;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+
+        .btn-success {
+            width: 100%;
+            padding: 10px;
+            font-weight: 500;
+            border-radius: 8px;
+        }
+
+        .btn-success:hover {
+            background-color: #157347;
+        }
+    </style>
+</head>
+<body>
+<div class="form-container mt-5">
+    <form method="post" action="{% url 'save_course' %}">
+        {% csrf_token %}
+        <h1 class="text-center">Add Course</h1>
+        <label class="form-label">Course Name</label>
+        <input type="text" name="c_name" class="form-control" placeholder="Enter your Course" >
+        <label class="form-label">Duration</label>
+        <input type="text" name="c_duration" class="form-control" placeholder="Enter Course duration" value="">
+        <label class="form-label">Fees</label>
+        <input type="text" name="c_fees" class="form-control" placeholder="Enter your Fees" value="">
+        <label class="form-label">Description</label>
+        <textarea class="form-control" name="c_desc" placeholder="Enter description"></textarea>
+        <label class="form-label">Trainer Name</label>
+        <input type="text" name="c_trainer" class="form-control" placeholder="Enter your Trainer Name" value=""><br>
+        <button type="submit" class="btn btn-success">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
