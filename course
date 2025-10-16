@@ -58,11 +58,14 @@
         <input type="text" name="c_fees" class="form-control" placeholder="Enter your Fees" value="">
         <label class="form-label">Description</label>
         <textarea class="form-control" name="c_desc" placeholder="Enter description"></textarea>
+        <input type="text" class="form-control" placeholder="Enter your address">
         <label class="form-label">Trainer Name</label>
         <input type="text" name="c_trainer" class="form-control" placeholder="Enter your Trainer Name" value=""><br>
         <button type="submit" class="btn btn-success">Submit</button>
+        
     </form>
 </div>
+
 
 </body>
 </html>
